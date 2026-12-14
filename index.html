@@ -229,6 +229,7 @@ footer a:hover{text-decoration:underline}
   <symbol id="i-sound" viewBox="0 0 24 24"><path d="M2.5 8.6h4.2l5.6-4.6v16l-5.6-4.6H2.5z"/><path d="M15.6 8.4a5 5 0 0 1 0 7.2M18.7 5.4a9.2 9.2 0 0 1 0 13.2" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
   <symbol id="i-mute" viewBox="0 0 24 24"><path d="M2.5 8.6h4.2l5.6-4.6v16l-5.6-4.6H2.5z"/><path d="M15.5 9l6 6M21.5 9l-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
   <symbol id="i-ris" viewBox="0 0 24 24"><path d="M12.3 2.3c5.4 0 9.4 3.8 9.4 9.2 0 5.7-4.4 10.2-9.9 10.2-5.4 0-9.5-4.4-9.5-9.8S6.7 2.3 12.3 2.3z"/><ellipse cx="8.9" cy="10.6" rx="2.4" ry="2.6" fill="#FFF8EC"/><ellipse cx="15.3" cy="10.6" rx="2.4" ry="2.6" fill="#FFF8EC"/><circle cx="9.2" cy="11" r="1.1"/><circle cx="15.6" cy="11" r="1.1"/><path d="M10.3 15.2q1.9 1.4 3.8 0" fill="none" stroke="#FFF8EC" stroke-width="1.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="5" y="1.5" width="14" height="21" rx="3.4"/><rect x="9.2" y="18.2" width="5.6" height="1.8" rx=".9" fill="#FFF8EC"/></symbol>
   <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 3.5v15M5.5 12.5 12 19l6.5-6.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
 
@@ -326,7 +327,7 @@ footer a:hover{text-decoration:underline}
     <div class="grid four">
       <div class="card step rv" style="--tilt:-1deg"><div class="n" style="background:var(--lime)">1</div>
         <div class="ill" aria-hidden="true"><span class="chip" style="background:var(--lime);transform:rotate(-4deg)"><svg class="i"><use href="#i-cards"/></svg>Pesca</span></div>
-        <h3>La sfida</h3><p>La scrivi tu oppure la peschi dal mazzo: ci sono 50 sfide pronte, tutte da fare lì dove siete, senza bisogno di altro.</p></div>
+        <h3>La sfida</h3><p>La scrivi tu oppure la peschi dal mazzo: ci sono 100 sfide pronte, metà da fare lì dove siete e metà col telefono in mano.</p></div>
       <div class="card step rv" style="--tilt:1deg"><div class="n" style="background:var(--yellow)">2</div>
         <div class="ill" aria-hidden="true"><span class="display" style="font-size:3.4rem">1–15</span></div>
         <h3>Quanto rischi?</h3><p>Chi riceve la sfida sceglie fino a che numero si gioca. Più è basso, più è facile che tocchi a lui, e gli altri lo sanno.</p></div>
@@ -353,7 +354,7 @@ footer a:hover{text-decoration:underline}
       <div class="card mode rv" style="background:var(--sky)"><div class="top"><h3>Battle</h3><div class="ico"><svg class="i"><use href="#i-spin"/></svg></div></div>
         <p>La bottiglia decide l'ordine, poi il telefono passa di mano finché qualcuno non ci casca. Se non ci casca nessuno, decide la moneta.</p><span class="players">Da 3 a 8 giocatori</span></div>
       <div class="card mode rv" style="background:var(--yellow)"><div class="top"><h3>Coraggio</h3><div class="ico"><svg class="i"><use href="#i-trophy"/></svg></div></div>
-        <p>Sei tu a scegliere quanto è difficile la sfida. Più è tosta, più punti prendi, e alla fine vince chi ha avuto più fegato.</p><span class="players">Da 2 a 8 giocatori</span></div>
+        <p>Sei tu a scegliere quanto è difficile la sfida. Più è tosta, più punti prendi, e alla fine vince chi ha avuto più fegato.</p><span class="players">Da 2 a 4 giocatori</span></div>
     </div>
   </div>
 </section>
@@ -363,17 +364,20 @@ footer a:hover{text-decoration:underline}
   <div class="wrap">
     <span class="eyebrow rv" style="background:var(--pink)">Nell'app</span>
     <h2 class="display rv">Piccole cose che<br>fanno ridere di più.</h2>
-    <div class="grid three">
+    <div class="grid two">
       <div class="card feat timer rv" style="background:#fff">
         <div class="art liquid"><div class="lvl"><svg viewBox="0 0 400 200" preserveAspectRatio="none"><path d="M0 20 Q50 0 100 20 T200 20 T300 20 T400 20 V200 H0Z" fill="#FFD84D" stroke="#111" stroke-width="3"/></svg></div></div>
         <span class="timer-num" id="ftimer">0:30</span>
-        <h3>Sfide a tempo</h3><p>Alcune sfide durano un po': plank per 30 secondi, scalzi per 3 minuti. Per quelle l'app fa partire un cronometro a tutto schermo. Il colore scende mentre il tempo passa, e quando arriva a zero la sfida è superata.</p></div>
+        <h3>Sfide a tempo</h3><p>Alcune sfide durano un po': plank per 30 secondi, scalzi per 3 minuti. Per quelle l'app fa partire un cronometro a tutto schermo. Il colore scende mentre il tempo passa. A zero compare il Ris di chi ce l'ha fatta, che festeggia, e si passa subito alla prossima.</p></div>
       <div class="card feat rv" style="background:var(--lilac)">
         <div class="bars" aria-hidden="true"><i></i><i style="animation-delay:-.3s"></i><i style="animation-delay:-.6s"></i><i style="animation-delay:-.15s"></i><i style="animation-delay:-.45s"></i></div>
-        <h3>Suoni e vibrazioni</h3><p>Durante il conto alla rovescia il telefono vibra a ogni battito. Se ne accorge anche chi fa finta di niente.</p></div>
+        <h3>Suoni e vibrazioni</h3><p>Pop, marimba, fischietti e molle che fanno boing, tutti fatti apposta per Riskit. Durante il conto alla rovescia il telefono vibra a ogni battito: se ne accorge anche chi fa finta di niente.</p></div>
       <div class="card feat rv" style="background:var(--peach)">
         <div class="polaroid" aria-hidden="true"><div><svg class="i"><use href="#i-camera"/></svg></div></div>
         <h3>I Ricordi</h3><p>Quando qualcuno fa la sfida puoi fargli una foto con la cornice di Riskit. Resta sul tuo telefono, non la carichiamo da nessuna parte.</p></div>
+      <div class="card feat rv" style="background:var(--mint)">
+        <div class="polaroid" aria-hidden="true"><div><svg class="i"><use href="#i-phone"/></svg></div></div>
+        <h3>Nuovo: sfide col telefono</h3><p>50 sfide nuove in cinque categorie: Chiamate, Messaggi e vocali, Senza segreti, Social e profilo, Vita reale. Le peschi con «Pesca nuova». Il telefono è il tuo e decidi tu: dove serve c'è il veto, e si può sempre dire "passo".</p></div>
     </div>
   </div>
 </section>
@@ -405,7 +409,7 @@ footer a:hover{text-decoration:underline}
     <div class="grid two" style="margin-top:34px">
       <div class="card plan rv">
         <h3>Gratis</h3><div class="amount">0 €</div><p>Per provarla con gli amici.</p>
-        <ul><li>Classic e Bomba senza limiti</li><li>Battle e Coraggio: 3 partite ogni 12 ore</li><li>50 sfide pronte e quelle che scrivi tu</li><li>10 foto nei Ricordi</li></ul>
+        <ul><li>Classic e Bomba senza limiti</li><li>Ogni 12 ore: 3 partite di Battle e 1 di Coraggio</li><li>100 sfide pronte e quelle che scrivi tu</li><li>10 foto nei Ricordi</li></ul>
       </div>
       <div class="card plan pro rv">
         <span class="sticker ribbon" style="background:var(--pink)">Una volta sola</span>
@@ -422,7 +426,8 @@ footer a:hover{text-decoration:underline}
     <h2 class="display rv" style="font-size:clamp(2rem,7vw,3rem)">Domande veloci</h2>
     <div class="rv">
       <details><summary>Serve un telefono a testa?</summary><p>No, ne basta uno. Ve lo passate di mano in mano, e quando si sceglie il numero lo schermo diventa scuro, così nessuno sbircia.</p></details>
-      <details><summary>Va bene anche per ragazzi?</summary><p>Sì. Le sfide sono pensate per tutte le età e non c'è niente di pericoloso o cattivo. E chi non se la sente può sempre dire "passo".</p></details>
+      <details><summary>Va bene anche per ragazzi?</summary><p>Sì. Le sfide classiche sono pensate per tutte le età e non c'è niente di pericoloso o cattivo. Quelle nuove col telefono (chiamate, vocali, storie) sono più adatte dai 13 anni in su, e le peschi solo se vuoi. Chi non se la sente può sempre dire "passo".</p></details>
+      <details><summary>L'app scrive o chiama qualcuno al posto mio?</summary><p>No. Riskit non legge i tuoi contatti né i tuoi messaggi e non manda niente. Le sfide col telefono le fai tu, con le tue app, solo se ci stai.</p></details>
       <details><summary>Serve internet?</summary><p>No, si gioca anche in treno o in montagna. Internet serve solo se vuoi comprare Premium.</p></details>
       <details><summary>Ci sarà su Android?</summary><p>Sì, ci stiamo lavorando.</p></details>
     </div>
@@ -562,14 +567,16 @@ ris.addEventListener("click", () => {
 /* ---------- Marquee delle sfide ---------- */
 const CH = [["Fai 10 piegamenti"], ["Resta scalzo per 3 minuti", 1], ["Plank per 30 secondi", 1], ["Cammina come un granchio"], ["Serenata di 20 secondi", 1], ["La risata più malvagia che sai fare"],
   ["Il discorso da Oscar"], ["Parla come un robot"], ["Beatbox per 20 secondi", 1], ["L'alfabeto al contrario"], ["Maglia al rovescio fino a fine partita"], ["Sfila in passerella"],
-  ["Balla per 30 secondi", 1], ["Telecronaca della stanza", 1], ["Gara di sguardi"], ["Disegna un gatto a occhi chiusi"]];
+  ["Balla per 30 secondi", 1], ["Telecronaca della stanza", 1], ["Gara di sguardi"], ["Disegna un gatto a occhi chiusi"],
+  ["Chiedi a un amico se adottare una capra", 1], ["Un vocale da robot", 1], ["Le tue ultime 3 ricerche"], ["La foto più vecchia della galleria"],
+  ["Tanti auguri a sorpresa", 1], ["Un sondaggio assurdo nelle storie"], ["Il maggiordomo del gruppo", 1], ["5 emoji, indovina il messaggio"]];
 const COLS = ["var(--yellow)", "var(--lime)", "var(--pink)", "var(--sky)", "var(--peach)", "var(--mint)", "#fff"];
 function fill(el, list, off) {
   const html = list.map(([t, timed], i) => `<span class="chip" style="background:${COLS[(i + off) % COLS.length]}"><svg class="i"><use href="#${timed ? "i-stopwatch" : "i-ris"}"/></svg>${t}</span>`).join("");
   el.innerHTML = html + html;
 }
-fill(document.getElementById("row1"), CH.slice(0, 8), 0);
-fill(document.getElementById("row2"), CH.slice(8), 3);
+fill(document.getElementById("row1"), CH.slice(0, 8).concat(CH.slice(16, 20)), 0);
+fill(document.getElementById("row2"), CH.slice(8, 16).concat(CH.slice(20)), 3);
 
 /* ---------- Demo giocabile ---------- */
 const DEMO = ["Fare 10 piegamenti (sulle ginocchia vale)", "Parlare come un robot fino al prossimo turno", "Fare la risata più malvagia che riesci",
